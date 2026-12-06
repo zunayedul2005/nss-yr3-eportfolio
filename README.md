@@ -1,0 +1,106 @@
+# Networks and Systems Security — E-Portfolio
+
+## Some choices I made and why
+
+| Choice | Reason |
+|---|---|
+| Hosting on GitHub | Weekly work is code-heavy; GitHub keeps code, documentation, and evidence in one place, and I already use it heavily. |
+| Documentation as README.md | Easiest to read alongside the code — no need to download a separate PDF. |
+| Jupyter Notebooks for the labs | The output is captured inline when the notebook runs, so evidence of execution is baked in — no screenshots to maintain. |
+| A single venv at the repo root | Every week runs against the same `requirements.txt`, so a fresh clone reproduces every lab with one `pip install`. |
+
+## How to run
+
+Use Python 3.12 or newer. At the repo root, create and activate a virtual environment:
+
+```bash
+python -m venv .venv
+./.venv/Scripts/Activate.ps1   # Windows PowerShell
+# or
+source .venv/bin/activate      # macOS / Linux
+```
+
+Install the dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+Open the relevant `.ipynb` in VSCode with the `.venv` kernel selected to run the notebooks.
+
+---
+
+## Week 1 — Introduction to Computer Security
+
+Installed VSCode and set up Python. Filled out the introduction-to-Python notebook and, during the seminar, answered a series of cybersecurity questions to test existing knowledge.
+
+- Introduction notebook: [`week1/`](week1/)
+- Seminar materials: [`week1/NSSec_W01_Workshop.pdf`](week1/NSSec_W01_Workshop.pdf)
+- Lecture slides: [`week1/1 - WK01 (1).pdf`](week1/1%20-%20WK01%20(1).pdf)
+
+## Week 2 — Network Security Fundamentals
+
+Learned how to encrypt and securely transfer messages between processes over a socket. The receiver generates an RSA keypair, exchanges a symmetric AES key with the sender, and decrypts the message. Keys are regenerated locally with `generate_keys.py` — they are **not** committed, so anyone cloning the repo can reproduce the demo from scratch.
+
+- Sender: [`week2/lab_code/sender.py`](week2/lab_code/sender.py)
+- Receiver: [`week2/lab_code/receiver.py`](week2/lab_code/receiver.py)
+- Key generator: [`week2/lab_code/generate_keys.py`](week2/lab_code/generate_keys.py)
+- Seminar materials: [`week2/NSSec_W02_Sem.pdf`](week2/NSSec_W02_Sem.pdf)
+
+To run:
+
+```bash
+cd week2/lab_code
+python generate_keys.py    # once — creates private_key.pem / public_key.pem
+python receiver.py         # terminal 1
+python sender.py           # terminal 2
+```
+
+## Week 3 — Authentication & Access Control
+
+Explored password strength analysis, password hashing (MD5 / SHA-256 vs bcrypt), salt & pepper, TOTP-based 2FA, brute-force simulation, and a complete authentication system.
+
+| Section | Notebook |
+|---|---|
+| 1. Password strength analysis | [`week3/strength_analysis.ipynb`](week3/strength_analysis.ipynb) |
+| 2. Hashing (MD5, SHA-256, bcrypt) | [`week3/hashing.ipynb`](week3/hashing.ipynb) |
+| 3. Salt & pepper | [`week3/salt_pepper.ipynb`](week3/salt_pepper.ipynb) |
+| 4. 2FA with TOTP | [`week3/2fa_totp.ipynb`](week3/2fa_totp.ipynb) |
+| 5. Brute-force simulation | [`week3/bruteforce.ipynb`](week3/bruteforce.ipynb) |
+| 6. Complete authentication system | [`week3/complete_system.ipynb`](week3/complete_system.ipynb) |
+
+- Seminar materials: [`week3/NSSec_W03_Sem.pdf`](week3/NSSec_W03_Sem.pdf)
+- Quiz proof: [`week3/quiz.pdf`](week3/quiz.pdf)
+
+## Week 4 — Malicious Software
+
+Coming soon.
+
+## Week 5 — Web Security & Vulnerabilities
+
+Coming soon.
+
+## Week 6 — Guest Lecture
+
+Coming soon.
+
+## Week 7 — Penetration Testing & Ethical Hacking
+
+Coming soon.
+
+## Week 8 — IoT & Cloud Security
+
+Coming soon.
+
+## Week 9 — Gen AI Security
+
+Coming soon.
+
+---
+
+## Reflection
+
+The full write-up lives at the repo root:
+
+- [`reflection.docx`](reflection.docx)
+- [`reflection.pdf`](reflection.pdf)
