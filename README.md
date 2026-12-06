@@ -20,7 +20,7 @@ python -m venv .venv
 source .venv/bin/activate      # macOS / Linux
 ```
 
-Install the dependencies:
+Install the dependencies (this includes `ipykernel`, which VSCode needs to execute the `.ipynb` notebooks):
 
 ```bash
 pip install -r requirements.txt
