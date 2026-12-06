@@ -1,0 +1,7 @@
+#week2
+cryptography
+#week3
+bcrypt
+pyotp
+qrcode
+pillow

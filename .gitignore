@@ -1,0 +1,8 @@
+/.venv/
+/typings/
+~$*.docx
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+totp_qr.png
+week2/lab_code/*.pem
