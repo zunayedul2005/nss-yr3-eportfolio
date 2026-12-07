@@ -8,3 +8,5 @@ pillow
 ipykernel
 #week4
 random
+#week5
+wapiti3
