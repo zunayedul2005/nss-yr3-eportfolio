@@ -6,3 +6,5 @@ __pycache__/
 .ipynb_checkpoints/
 totp_qr.png
 week2/lab_code/*.pem
+week4/integrity_demo/
+week4/samples/

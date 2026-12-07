@@ -74,7 +74,21 @@ Explored password strength analysis, password hashing (MD5 / SHA-256 vs bcrypt),
 
 ## Week 4 — Malicious Software
 
-Coming soon.
+Built a trusted file-hash baseline, flagged tampering by comparing later scans
+against it, scanned sample scripts for malicious signature patterns, simulated
+worm propagation across a mock network, and assembled a small outbound-traffic
+monitor as a countermeasure prototype.
+
+| Section | Notebook |
+|---|---|
+| 1. File integrity checker | [`week4/integrity_checker.ipynb`](week4/integrity_checker.ipynb) |
+| 2. Detecting suspicious changes | [`week4/change_detector.ipynb`](week4/change_detector.ipynb) |
+| 3. Signature-based malware detection | [`week4/signature_scanner.ipynb`](week4/signature_scanner.ipynb) |
+| 4. Worm propagation simulation | [`week4/worm_simulation.ipynb`](week4/worm_simulation.ipynb) |
+| 5. Countermeasure design | [`week4/monitoring_prototype.ipynb`](week4/monitoring_prototype.ipynb) |
+
+- Seminar materials: [`week4/NSSec_WK04_Sem.pdf`](week4/NSSec_WK04_Sem.pdf)
+- Quiz proof: [`week4/quiz.pdf`](week4/quiz.pdf)
 
 ## Week 5 — Web Security & Vulnerabilities
 
