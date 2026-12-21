@@ -10,3 +10,10 @@ ipykernel
 random
 #week5
 wapiti3
+ipython
+#week6
+requests
+python-nmap
+#week 8
+pefile
+yara-python

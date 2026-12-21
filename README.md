@@ -94,17 +94,37 @@ monitor as a countermeasure prototype.
 
 Coming soon.
 
-## Week 6 — Guest Lecture
+## Week 6 — Penetration testing
+
+Explored the reconnaissance and scanning phases of a penetration test: passive whois/IP lookup, black-box HTTP header inspection, a pure-Python port scanner, and service detection via `python-nmap`. All active scanning was confined to localhost or a public informational domain, in line with the workshop's ethical scoping rules.
+
+| Section | Notebook |
+|---|---|
+| 1. Passive reconnaissance | [`week6/whois_lookup.ipynb`](week6/whois_lookup.ipynb) |
+| 2. Black-box recon | [`week6/blackbox_recon.ipynb`](week6/blackbox_recon.ipynb) |
+| 3. Port scanner | [`week6/port_scanner.ipynb`](week6/port_scanner.ipynb) |
+| 4. Nmap service detection | [`week6/nmap_scan.ipynb`](week6/nmap_scan.ipynb) |
+
+- Seminar materials: [`week6/NSSec_W06_Sem.pdf`](week6/NSSec_W06_Sem.pdf)
+
+## Week 7 —  IoT & Cloud Security
 
 Coming soon.
 
-## Week 7 — Penetration Testing & Ethical Hacking
+## Week 8 — Reverse Engineering
 
-Coming soon.
+Static analysis of a benign Windows Portable Executable (Microsoft Sysinternals Procmon.exe). The sample is never executed; every step is static. The workflow covers cryptographic hashes as IOCs, printable string extraction, PE header and import inspection, YARA rule matching, and an integrated triage pipeline.
 
-## Week 8 — IoT & Cloud Security
+| Section | Notebook |
+|---|---|
+| 1. Hash calculation | [`week8/hashes.ipynb`](week8/hashes.ipynb) |
+| 2. String extraction | [`week8/string_extraction.ipynb`](week8/string_extraction.ipynb) |
+| 3. PE header inspection | [`week8/pe_inspection.ipynb`](week8/pe_inspection.ipynb) |
+| 4. YARA analysis | [`week8/yara_analysis.ipynb`](week8/yara_analysis.ipynb) |
+| 5. Integrated triage | [`week8/integrated_triage.ipynb`](week8/integrated_triage.ipynb) |
 
-Coming soon.
+- Seminar materials: [`week8/NSSec_W08_Sem.pdf`](week8/NSSec_W08_Sem.pdf)
+- Sample download: [Sysinternals Process Monitor](https://learn.microsoft.com/sysinternals/downloads/procmon)
 
 ## Week 9 — Gen AI Security
 

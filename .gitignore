@@ -10,3 +10,12 @@ week4/integrity_demo/
 week4/samples/
 week5/wapiti_output/
 week5/juice_output/
+# binary samples and downloaded archives
+*.exe
+*.dll
+*.zip
+samples/
+ProcessMonitor/
+
+# keep notebook outputs as evidence
+!outputs/*.json

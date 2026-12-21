@@ -1,0 +1,214 @@
+{
+  "hashes": {
+    "md5": "86e4073533b3534c8a3a9216440d259d",
+    "sha1": "c20ff6f0e8a02988b0d0faaa2ba34f327f778873",
+    "sha256": "106ac64d3ab527852de3b6f0c5273d2e2609af7235f8d6236b83a45f10c8a1bd"
+  },
+  "string_count": 27390,
+  "sample_strings": [
+    "!This program cannot be run in DOS mode.",
+    "uRich:",
+    ".text",
+    "`.rdata",
+    "@.data",
+    ".rsrc",
+    "@.reloc",
+    "USWV",
+    "oc f",
+    "^_[]"
+  ],
+  "imports": [
+    {
+      "dll": "WS2_32.dll",
+      "functions": [
+        "connect",
+        "getsockname",
+        "listen",
+        "bind",
+        "send"
+      ]
+    },
+    {
+      "dll": "VERSION.dll",
+      "functions": [
+        "GetFileVersionInfoW",
+        "VerQueryValueW",
+        "GetFileVersionInfoSizeW"
+      ]
+    },
+    {
+      "dll": "COMCTL32.dll",
+      "functions": [
+        "ImageList_ReplaceIcon",
+        "ImageList_DragMove",
+        "ImageList_DragShowNolock",
+        "ImageList_DragEnter",
+        "ImageList_BeginDrag"
+      ]
+    },
+    {
+      "dll": "FLTLIB.DLL",
+      "functions": [
+        "FilterSendMessage",
+        "FilterGetMessage",
+        "FilterReplyMessage",
+        "FilterConnectCommunicationPort"
+      ]
+    },
+    {
+      "dll": "KERNEL32.dll",
+      "functions": [
+        "GetCurrentThreadId",
+        "VerifyVersionInfoW",
+        "VerSetConditionMask",
+        "RaiseException",
+        "GlobalAddAtomW"
+      ]
+    },
+    {
+      "dll": "USER32.dll",
+      "functions": [
+        "EqualRect",
+        "FlashWindowEx",
+        "PeekMessageW",
+        "DrawEdge",
+        "GetWindowPlacement"
+      ]
+    },
+    {
+      "dll": "GDI32.dll",
+      "functions": [
+        "SetROP2",
+        "SaveDC",
+        "ExcludeClipRect",
+        "PatBlt",
+        "SetPixel"
+      ]
+    },
+    {
+      "dll": "COMDLG32.dll",
+      "functions": [
+        "PrintDlgW",
+        "ChooseFontW",
+        "GetSaveFileNameW",
+        "GetOpenFileNameW",
+        "FindTextW"
+      ]
+    },
+    {
+      "dll": "ADVAPI32.dll",
+      "functions": [
+        "RegSetValueExW",
+        "ConvertStringSecurityDescriptorToSecurityDescriptorW",
+        "ConvertStringSidToSidW",
+        "AdjustTokenPrivileges",
+        "LookupPrivilegeValueW"
+      ]
+    },
+    {
+      "dll": "SHELL32.dll",
+      "functions": [
+        "SHGetSpecialFolderLocation",
+        "ExtractIconExW",
+        "SHGetPathFromIDListW",
+        "CommandLineToArgvW",
+        "SHChangeNotify"
+      ]
+    },
+    {
+      "dll": "ole32.dll",
+      "functions": [
+        "CoTaskMemRealloc",
+        "CoTaskMemAlloc",
+        "RegisterDragDrop",
+        "CoTaskMemFree",
+        "OleUninitialize"
+      ]
+    },
+    {
+      "dll": "OLEAUT32.dll",
+      "functions": [
+        "SysFreeString",
+        "VariantInit",
+        "VariantClear",
+        "SafeArrayGetLBound",
+        "SafeArrayGetUBound"
+      ]
+    },
+    {
+      "dll": "SHLWAPI.dll",
+      "functions": [
+        "SHAutoComplete"
+      ]
+    },
+    {
+      "dll": "UxTheme.dll",
+      "functions": [
+        "IsAppThemed",
+        "SetWindowTheme",
+        "IsThemeActive",
+        "IsCompositionActive"
+      ]
+    },
+    {
+      "dll": "dwmapi.dll",
+      "functions": [
+        "DwmSetWindowAttribute",
+        "DwmDefWindowProc"
+      ]
+    },
+    {
+      "dll": "ntdll.dll",
+      "functions": [
+        "RtlGetVersion"
+      ]
+    }
+  ],
+  "urls": [
+    "https://go.microsoft.com/fwlink/?LinkId=521839",
+    "https://go.microsoft.com/fwlink/?LinkId=521839",
+    "https://go.microsoft.com/fwlink/?LinkId=521839\\ul0\\cf0}}}}\\f0\\fs20",
+    "https://microsoft.com/exporting",
+    "https://microsoft.com/exporting}}}}\\f0\\fs19",
+    "http://www.microsoft.com/pkiops/crl/Microsoft%20Windows%20Third%20Party%20Component%20CA%202012.crl0\u0006\b+\u0006\u0001\u0005\u0005\u0007\u0001\u0001\u0004u0s0q\u0006\b+\u0006\u0001\u0005\u0005\u00070\u0002ehttp://www.microsoft.com/pkiops/certs/Microsoft%20Windows%20Third%20Party%20Component%20CA%202012.crt0",
+    "http://crl.microsoft.com/pki/crl/products/MicRooCerAut_2010-06-23.crl0Z\u0006\b+\u0006\u0001\u0005\u0005\u0007\u0001\u0001\u0004N0L0J\u0006\b+\u0006\u0001\u0005\u0005\u00070\u0002>http://www.microsoft.com/pki/certs/MicRooCerAut_2010-06-23.crt0",
+    "https://www.sysinternals.com0",
+    "http://www.microsoft.com/pkiops/crl/Microsoft%20Time-Stamp%20PCA%202010(1).crl0l\u0006\b+\u0006\u0001\u0005\u0005\u0007\u0001\u0001\u0004`0^0\\\u0006\b+\u0006\u0001\u0005\u0005\u00070\u0002Phttp://www.microsoft.com/pkiops/certs/Microsoft%20Time-Stamp%20PCA%202010(1).crt0",
+    "http://www.microsoft.com/pkiops/Docs/Repository.htm0\u0013\u0006\u0003U",
+    "http://crl.microsoft.com/pki/crl/products/MicRooCerAut_2010-06-23.crl0Z\u0006\b+\u0006\u0001\u0005\u0005\u0007\u0001\u0001\u0004N0L0J\u0006\b+\u0006\u0001\u0005\u0005\u00070\u0002>http://www.microsoft.com/pki/certs/MicRooCerAut_2010-06-23.crt0",
+    "https://go.microsoft.com/fwlink/?LinkId=521839",
+    "https://go.microsoft.com/fwlink/?LinkId=521839",
+    "https://go.microsoft.com/fwlink/?LinkId=521839\\ul0\\cf0}}}}\\f0\\fs20",
+    "https://microsoft.com/exporting",
+    "https://microsoft.com/exporting}}}}\\f0\\fs19",
+    "http://www.microsoft.com/pkiops/crl/Microsoft%20Windows%20Third%20Party%20Component%20CA%202012.crl0\u0006\b+\u0006\u0001\u0005\u0005\u0007\u0001\u0001\u0004u0s0q\u0006\b+\u0006\u0001\u0005\u0005\u00070\u0002ehttp://www.microsoft.com/pkiops/certs/Microsoft%20Windows%20Third%20Party%20Component%20CA%202012.crt0",
+    "http://crl.microsoft.com/pki/crl/products/MicRooCerAut_2010-06-23.crl0Z\u0006\b+\u0006\u0001\u0005\u0005\u0007\u0001\u0001\u0004N0L0J\u0006\b+\u0006\u0001\u0005\u0005\u00070\u0002>http://www.microsoft.com/pki/certs/MicRooCerAut_2010-06-23.crt0",
+    "https://www.sysinternals.com0",
+    "http://www.microsoft.com/pkiops/crl/Microsoft%20Time-Stamp%20PCA%202010(1).crl0l\u0006\b+\u0006\u0001\u0005\u0005\u0007\u0001\u0001\u0004`0^0\\\u0006\b+\u0006\u0001\u0005\u0005\u00070\u0002Phttp://www.microsoft.com/pkiops/certs/Microsoft%20Time-Stamp%20PCA%202010(1).crt0",
+    "http://www.microsoft.com/pkiops/Docs/Repository.htm0\u0013\u0006\u0003U",
+    "http://crl.microsoft.com/pki/crl/products/MicRooCerAut_2010-06-23.crl0Z\u0006\b+\u0006\u0001\u0005\u0005\u0007\u0001\u0001\u0004N0L0J\u0006\b+\u0006\u0001\u0005\u0005\u00070\u0002>http://www.microsoft.com/pki/certs/MicRooCerAut_2010-06-23.crt0",
+    "http://schemas.microsoft.com/SMI/2005/WindowsSettings",
+    "http://www.microsoft.com/pkiops/crl/Microsoft%20Code%20Signing%20PCA%202024.crl0m\u0006\b+\u0006\u0001\u0005\u0005\u0007\u0001\u0001\u0004a0_0]\u0006\b+\u0006\u0001\u0005\u0005\u00070\u0002Qhttp://www.microsoft.com/pkiops/certs/Microsoft%20Code%20Signing%20PCA%202024.crt0",
+    "http://crl.microsoft.com/pki/crl/products/MicRooCerAut2011_2011_03_22.crl0^\u0006\b+\u0006\u0001\u0005\u0005\u0007\u0001\u0001\u0004R0P0N\u0006\b+\u0006\u0001\u0005\u0005\u00070\u0002Bhttp://www.microsoft.com/pki/certs/MicRooCerAut2011_2011_03_22.crt0",
+    "https://www.sysinternals.com0",
+    "http://www.microsoft.com/pkiops/crl/Microsoft%20Time-Stamp%20PCA%202010(1).crl0l\u0006\b+\u0006\u0001\u0005\u0005\u0007\u0001\u0001\u0004`0^0\\\u0006\b+\u0006\u0001\u0005\u0005\u00070\u0002Phttp://www.microsoft.com/pkiops/certs/Microsoft%20Time-Stamp%20PCA%202010(1).crt0",
+    "http://www.microsoft.com/pkiops/Docs/Repository.htm0\u0013\u0006\u0003U",
+    "http://crl.microsoft.com/pki/crl/products/MicRooCerAut_2010-06-23.crl0Z\u0006\b+\u0006\u0001\u0005\u0005\u0007\u0001\u0001\u0004N0L0J\u0006\b+\u0006\u0001\u0005\u0005\u00070\u0002>http://www.microsoft.com/pki/certs/MicRooCerAut_2010-06-23.crt0",
+    "http://schemas.microsoft.com/SMI/2005/WindowsSettings",
+    "http://www.microsoft.com/pkiops/crl/Microsoft%20Code%20Signing%20PCA%202024.crl0m\u0006\b+\u0006\u0001\u0005\u0005\u0007\u0001\u0001\u0004a0_0]\u0006\b+\u0006\u0001\u0005\u0005\u00070\u0002Qhttp://www.microsoft.com/pkiops/certs/Microsoft%20Code%20Signing%20PCA%202024.crt0",
+    "http://crl.microsoft.com/pki/crl/products/MicRooCerAut2011_2011_03_22.crl0^\u0006\b+\u0006\u0001\u0005\u0005\u0007\u0001\u0001\u0004R0P0N\u0006\b+\u0006\u0001\u0005\u0005\u00070\u0002Bhttp://www.microsoft.com/pki/certs/MicRooCerAut2011_2011_03_22.crt0",
+    "https://www.sysinternals.com0",
+    "http://www.microsoft.com/pkiops/crl/Microsoft%20Time-Stamp%20PCA%202010(1).crl0l\u0006\b+\u0006\u0001\u0005\u0005\u0007\u0001\u0001\u0004`0^0\\\u0006\b+\u0006\u0001\u0005\u0005\u00070\u0002Phttp://www.microsoft.com/pkiops/certs/Microsoft%20Time-Stamp%20PCA%202010(1).crt0",
+    "http://www.microsoft.com/pkiops/Docs/Repository.htm0\u0013\u0006\u0003U",
+    "http://crl.microsoft.com/pki/crl/products/MicRooCerAut_2010-06-23.crl0Z\u0006\b+\u0006\u0001\u0005\u0005\u0007\u0001\u0001\u0004N0L0J\u0006\b+\u0006\u0001\u0005\u0005\u00070\u0002>http://www.microsoft.com/pki/certs/MicRooCerAut_2010-06-23.crt0"
+  ],
+  "ips": [
+    "2.0.0.0",
+    "6.0.0.0",
+    "2.0.0.0",
+    "6.0.0.0"
+  ],
+  "yara_matches": [
+    "Simple"
+  ]
+}
