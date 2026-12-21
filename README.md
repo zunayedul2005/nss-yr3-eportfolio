@@ -136,5 +136,5 @@ Coming soon.
 
 The full write-up lives at the repo root:
 
-- [`reflection.docx`](reflection.docx)
+- [`reflections.docx`](reflections.docx)
 - [`reflection.pdf`](reflection.pdf)
