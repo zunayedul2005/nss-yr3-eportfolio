@@ -43,9 +43,9 @@ Installed VSCode and set up Python. Filled out the introduction-to-Python notebo
 Learned how to encrypt and securely transfer messages between processes over a socket. The receiver generates an RSA keypair, exchanges a symmetric AES key with the sender, and decrypts the message. Keys are regenerated locally with `generate_keys.py` — they are **not** committed, so anyone cloning the repo can reproduce the demo from scratch.
 
 - Sender: [`week2/lab_code/sender.py`](week2/lab_code/sender.py)
-- Sender terminal : ![Sender terminal](image-1.png)
+- Sender terminal : ![`week2\lab_code\sender.png`](week2\lab_code\sender.png)
 - Receiver: [`week2/lab_code/receiver.py`](week2/lab_code/receiver.py)
-- Receiver terminal: ![receiver terminal](image.png)
+- Receiver terminal: ![`week2/lab_code/receiver.png`](week2/lab_code/receiver.png)
 - Key generator: [`week2/lab_code/generate_keys.py`](week2/lab_code/generate_keys.py)
 - Seminar materials: [`week2/NSSec_W02_Sem.pdf`](week2/NSSec_W02_Sem.pdf)
 
