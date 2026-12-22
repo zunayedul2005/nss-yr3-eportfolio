@@ -129,8 +129,23 @@ Static analysis of a benign Windows Portable Executable (Microsoft Sysinternals 
 - Sample download: [Sysinternals Process Monitor](https://learn.microsoft.com/sysinternals/downloads/procmon)
 
 ## Week 9 — Gen AI Security
+## Week 9 — Gen AI Security
 
-Coming soon.
+Deployed a small LLM locally with Ollama and tested the major generative AI threat
+categories from the lecture: prompt injection, data poisoning, model inversion, and
+model extraction. The tests were repeated against a second model to compare
+behaviour, and the final notebook proposes mitigation strategies based on the
+observed results. All inference ran locally, so no data left the machine.
+
+| Section | Notebook |
+|---|---|
+| 1. Local model setup | [`week9/deploy_local.ipynb`](week9/deploy_local.ipynb) |
+| 2. Threat categories | [`week9/threat_categories.ipynb`](week9/threat_categories.ipynb) |
+| 3. Model comparison | [`week9/model_comparison.ipynb`](week9/model_comparison.ipynb) |
+| 4. Defence proposals | [`week9/defences.ipynb`](week9/defences.ipynb) |
+
+- Seminar materials: [`week9/NSSec_W09_Sem.pdf`](week9/NSSec_W09_Sem.pdf)
+
 
 ---
 

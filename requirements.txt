@@ -17,3 +17,5 @@ python-nmap
 #week 8
 pefile
 yara-python
+week 9
+ollama

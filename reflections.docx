@@ -1,4 +1,4 @@
-REFLECTION - Weeks 1 to 4
+REFLECTION - Weeks 1 to 9
 
 By: Zunayedul Islam
 
@@ -22,3 +22,5 @@ Week 6 was the first week where the perspective shifted fully to the attacker's 
 week 8: In this exercise I computed MD5, SHA1, and SHA256 hashes for a benign PE file and demonstrated the avalanche effect by flipping a single bit and comparing the resulting SHA256 digests.
 
 Hashing is useful for exact file matching in threat intel platforms and allowlists, but the avalanche test showed why it cannot spot modified variants. Because any tiny change creates a completely new hash, hash blacklists are easy to bypass. To make detection stronger, hashing should be paired with fuzzy hashing (like ssdeep or tlsh) and structural rules like YARA.
+
+week 9 : Week 9 shifted the attack surface from networks and hosts to local LLM behaviour, where prompt injection showed models cannot reliably separate instructions from user input. Stateless tests could not prove poisoning persistence, inversion highlighted the ambiguity between leaks and hallucinations, and extraction and model comparisons showed that sampling and smaller size do not guarantee safety. Like earlier weeks on RSA, hashing, and static detection, the main takeaway is that a model is not a trust boundary, so defences must sit in the surrounding architecture.
