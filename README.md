@@ -94,7 +94,19 @@ monitor as a countermeasure prototype.
 
 ## Week 5 — Web Security & Vulnerabilities
 
-Coming soon.
+Scanned deliberately vulnerable web applications for common web vulnerabilities.
+Wapiti was run against Google Gruyere, with the raw scanner output kept for
+reference. OWASP Juice Shop was used as a second target to inspect the same
+classes of issues manually. Findings and notes are in the notebooks.
+
+| Section | Notebook |
+|---|---|
+| 1. Wapiti scan (Google Gruyere) | [`week5/wapiti_scan.ipynb`](week5/wapiti_scan.ipynb) |
+| 2. Juice Shop testing | [`week5/juice.ipynb`](week5/juice.ipynb) |
+
+- Seminar materials: [`week5/NSSec_W05_Sem.pdf`](week5/NSSec_W05_Sem.pdf)
+- Wapiti output: [`week5/wapiti_output/`](week5/wapiti_output/)
+- Juice Shop screenshot: [`week5/juice-shop.png`](week5/juice-shop.png)
 
 ## Week 6 — Penetration testing
 
@@ -111,7 +123,7 @@ Explored the reconnaissance and scanning phases of a penetration test: passive w
 
 ## Week 7 —  IoT & Cloud Security
 
-Coming soon.
+Week 7 lab quiz : [`week7/week7_quiz.png`](week7/week7_quiz.png)
 
 ## Week 8 — Reverse Engineering
 
@@ -128,7 +140,6 @@ Static analysis of a benign Windows Portable Executable (Microsoft Sysinternals 
 - Seminar materials: [`week8/NSSec_W08_Sem.pdf`](week8/NSSec_W08_Sem.pdf)
 - Sample download: [Sysinternals Process Monitor](https://learn.microsoft.com/sysinternals/downloads/procmon)
 
-## Week 9 — Gen AI Security
 ## Week 9 — Gen AI Security
 
 Deployed a small LLM locally with Ollama and tested the major generative AI threat
